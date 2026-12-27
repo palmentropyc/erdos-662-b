@@ -1,0 +1,2 @@
+test_counting: {'sets': 30974, 'long edges': 62413, 'A': 121721, 'bad': 112, 'L': 414490, 'long L': 25, 'flips': 0, 'least slack': 4.0}
+test_counting: no violation found

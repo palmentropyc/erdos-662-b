@@ -1,0 +1,5 @@
+nine: points 9, t = 1.7207000, degrees [9, 10, 8, 9, 9, 8, 10, 9, 8], sum 80, average 80/9 = 8.888889, smallest squared distance 1.000016966, largest short squared distance 2.960791611 (t^2 = 2.960808490)
+    density (points per unit area) 0.870681
+fourteen: points 14, t = 1.6869000, degrees [9, 10, 8, 9, 9, 8, 9, 9, 8, 9, 9, 10, 8, 9], sum 124, average 124/14 = 8.857143, smallest squared distance 1.000035618, largest short squared distance 2.845596092 (t^2 = 2.845631610)
+    density (points per unit area) 0.848271
+check_crystals: all checks passed

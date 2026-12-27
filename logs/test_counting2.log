@@ -1,0 +1,2 @@
+test_counting2: {'sets': 37116, 'T': 90890, 'collinear hull': 3190, 'B tight': 48255, 'B tight with bad': 114, 'path4': 4868, 'bad': 6720, 'path2': 52735, 'long L': 3571, 'long L with a wide angle': 0, 'path3': 926, 'cycle5': 5261, 'flips': 39827, 'claimA situations': 945} least slack per point 0.0
+test_counting2: no violation found

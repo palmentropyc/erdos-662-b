@@ -1,0 +1,2 @@
+test_lemmas: {'sets': 10755, 'crossing pairs': 170898, 'bad pairs': 245, 'best': 7.722222222222222, 'lemma 3 minimum': 128.91263352031152, 'cycle 5': 598, 'path 2': 81804, 'path 4': 205, 'path 3': 20}
+test_lemmas: no violation found
